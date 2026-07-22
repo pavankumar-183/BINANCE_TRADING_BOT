@@ -1,0 +1,23 @@
+
+BINANCE_TRADING_BOT/
+│
+├── Trading_bot/
+│   ├── __init__.py
+│   ├── client.py
+│   ├── logging_config.py
+│   ├── orders.py
+│   └── validators.py
+│
+├── logs/
+│
+├── .env
+├── .gitignore
+├── cli.py
+├── README.md
+└── requirements.txt
+2026-07-22 07:44:24,618 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=MARKET | Quantity=3.0
+2026-07-22 07:44:25,989 | ERROR | Binance API Error: APIError(code=-2019): Margin is insufficient.
+2026-07-22 07:47:46,253 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=LIMIT | Quantity=5.0 | Price=450.0
+2026-07-22 07:47:46,783 | INFO | Order Response | OrderId=23263560221 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-22 07:59:37,244 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=LIMIT | Quantity=7.0 | Price=9000.0
+2026-07-22 07:59:37,670 | INFO | Order Response | OrderId=23265166422 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A

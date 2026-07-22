@@ -1,0 +1,38 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python Environment Files
+.python-version
+
+# Log Files
+*.log
+
+# Keep the assignment log folder
+!logs/
+!logs/trading.log
